@@ -4,19 +4,25 @@ English · [Русский](README.ru.md)
 
 Deadlock character mods by Amakitsune. Take aim with Botan’s rifle, fire carrots from Pekora’s bazooka or grapple with Bijou’s crystal hook. The collection covers 11 heroes.
 
-| Deadlock hero | hololive talent | VPK numbers | Highlights |
-|---|---|---|---|
-| Vindicta | Shishiro Botan | 88, 91 | Custom rifle, SSRB grenade icon and Japanese voice clips. |
-| Deadman Danny | Usada Pekora | 89, 90 | Carrot rocket pack, Peko Bazooka and carrot missiles. |
-| Drifter | Hoshimachi Suisei | 82 | Maid outfit, claw artwork and custom audio for the ultimate. |
-| Infernus | Takanashi Kiara | 83 | Golden phoenix flames and feather-themed ability icons. |
-| Haze | Sakamata Chloe | 84 | Custom dagger model, red and black effects and voice lines. |
-| Silver | Ookami Mio | 85 | Queen outfit, wolf transformation and a replacement bola. |
-| Mina | Yozora Mel | 86 | Golden effects and custom bat models. |
-| Yamato | Koseki Bijou | 92, 93 | Crystal grappling hook, crystal chain and chiming footsteps. |
-| Victor | Kureiji Ollie | 94, 95 | Ollie with Udin-themed weapon details and a separate voice pack. |
-| Paige | Shiori Novella | 96, 97 | Custom books, scissors and spell effects. |
-| Calico | Vestia Zeta | 99, 98 | Cat form, clawball bomb and red ability effects. |
+[Download the mods](https://github.com/Amakitsune404/DeadlockHolo/releases/tag/v1.0.0)
+
+## Hero replacements
+
+Each replacement in the full collection has a character model, voice lines and hero UI. The VPK numbers match the files in the collection archive.
+
+| Deadlock hero → hololive talent | What changes in game | VPK |
+|---|---|---|
+| **Vindicta → Shishiro Botan** | Botan carries a rifle inspired by hololive Alternative. Her twin tails and coat move with her. Throw a grenade to hear “Poi!” and look for the SSRB bomb on its ability icon. | 88, 91 |
+| **Deadman Danny → Usada Pekora** | Pekora wears a carrot rocket pack and aims the Peko Bazooka through bunny-ear sights. Carrot Salvo fires carrots that stick in the ground as mines. Her laugh plays during the ultimate. | 89, 90 |
+| **Drifter → Hoshimachi Suisei** | Suisei wears her maid outfit with an animated braid, ribbons and layered skirt. The claw gets new artwork in the HUD. A player caught in Drifter’s ultimate hears one of four ghostly laughs. | 82 |
+| **Infernus → Takanashi Kiara** | Kiara fires golden phoenix flames edged in scarlet. Her ability icons show a phoenix and its feathers. Flame Dash becomes Phoenix Rush, and the ultimate is renamed Rebirth. | 83 |
+| **Haze → Sakamata Chloe** | Chloe carries suppressed Uzis and throws an orca-fin knife with Sleep Dagger. Her ability effects turn scarlet, with dark smoke and dust. | 84 |
+| **Silver → Ookami Mio** | Mio wears her queen outfit and carries a shotgun with dark red lacquer and gold tarot motifs. Her ultimate transforms her into a black wolf with a bow. | 85 |
+| **Mina → Yozora Mel** | Mel keeps Mina’s umbrella. Golden effects accompany a swarm of little black bats with amber eyes, fangs and Mel’s red and blue star clips. The bats also appear during reloads. | 86 |
+| **Yamato → Koseki Bijou** | Bijou wields the TOMATO katana. Her grapple sends a pointed crystal toward the target and trails a chain of crystal beads. Her footsteps chime. | 92, 93 |
+| **Victor → Kureiji Ollie** | Ollie fires the Udin Launcher, a hand puppet whose mouth is the muzzle. Her third ability surrounds her with an acid-green aura. Her voice is packaged separately in VPK 95. | 94, 95 |
+| **Paige → Shiori Novella** | Shiori carries custom books. Saved Bookmark summons talisman bookmarks in place of the shield and sword. Spoiler Alert drops a giant pair of purple scissors at the impact point. | 96, 97 |
+| **Calico → Vestia Zeta** | Zeta’s first ability throws a white spy grenade with black bands and a red flash. Her third ability transforms her into a grey tabby matching the cat on her shoulder. | 99, 98 |
 
 ## Installation
 

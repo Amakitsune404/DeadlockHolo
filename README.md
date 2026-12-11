@@ -26,7 +26,7 @@ Each replacement in the full collection has a character model, voice lines and h
 
 ## Installation
 
-**Winter build 27303976.** Close the game and back up `game/citadel/gameinfo.gi`. In `FileSystem > SearchPaths`, preserve the language paths and use the following block for addons, citadel and core. Adding only the addons line caused a startup error reading `user_keys_default`. Steam verification restores the stock configuration. In-game skin verification is pending.
+**Winter build 27303976.** Close the game and back up `game/citadel/gameinfo.gi`. In `FileSystem > SearchPaths`, preserve the language paths and use the following block for addons, citadel and core. Adding only the addons line caused a startup error reading `user_keys_default`. Steam verification restores the stock configuration.
 
 ```
 Game    citadel/addons
@@ -48,4 +48,6 @@ Install the shared `pak87_dir.vpk` once with the collection. It contains localiz
 
 Mods by Amakitsune. Deadlock belongs to Valve. The hololive characters belong to their respective rights holders. This is a non-commercial fan project. The standalone Botan and Pekora archives include model credits, voice sources and disclosures for AI-generated artwork.
 
-VPK entry checksums and ZIP integrity were verified. The collection uses locally installed packages. Gameplay on the latest Deadlock patch has yet to be verified.
+VPK entry checksums and ZIP integrity were verified. The collection uses locally installed packages.
+
+On build 27303976, the game launched and Botan appeared with her rifle in the winter hideout. The other ten replacements have not been individually tested on this build.

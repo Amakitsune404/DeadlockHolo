@@ -26,7 +26,17 @@ Each replacement in the full collection has a character model, voice lines and h
 
 ## Installation
 
-**Winter update (build 27303976).** Close Deadlock and back up `game/citadel/gameinfo.gi`. In `FileSystem > SearchPaths`, ensure `Game citadel/addons` appears on its own line immediately above `Game citadel`. Restart after installing the VPKs. Check this setting again after game updates. Each player installs the mods locally.
+**Winter build 27303976.** Close the game and back up `game/citadel/gameinfo.gi`. In `FileSystem > SearchPaths`, preserve the language paths and use the following block for addons, citadel and core. Adding only the addons line caused a startup error reading `user_keys_default`. Steam verification restores the stock configuration. In-game skin verification is pending.
+
+```
+Game    citadel/addons
+Mod     citadel
+Write   citadel
+Game    citadel
+Mod     core
+Write   core
+Game    core
+```
 
 1. Close Deadlock. Extract `DeadlockHolo-collection.zip` for the whole collection. For Botan or Pekora alone, choose her `full` archive (skin, voice and names) or `skin_only` archive (skin and UI).
 2. Open the game folder through Steam. Manual installation requires addon loading from `game/citadel/addons/`. Copy the selected VPKs there. Keep the numbered filenames for the collection. If a number is occupied, back up the conflicting mod first. For the standalone archives, give each selected VPK a free name such as `pak60_dir.vpk`.

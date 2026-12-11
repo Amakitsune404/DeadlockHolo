@@ -27,11 +27,16 @@ Deadlockのヒーロー11人をホロライブのタレントに置き換える�
 ## 導入方法
 
 1. Deadlockを終了します。全員分を入れる場合は `DeadlockHolo-collection.zip` を展開します。ぼたんとぺこらには個別版もあります。`full` にはスキン・ボイス・名前の変更が、`skin_only` にはスキンとUIが含まれます。
-2. SteamライブラリでDeadlockを右クリックし、「管理」→「ローカルファイルを閲覧」を選びます。**冬のアップデート（ビルド27303976）以降**は、まず `game/citadel/gameinfo.gi` のバックアップをゲームフォルダーの外に保存してください。ファイルをテキストエディターで開き、`FileSystem` 内の `SearchPaths` で、次の2行がこの順に並ぶようにします。1行目が消えていたら追加してください。
+2. SteamライブラリでDeadlockを右クリックし、「管理」→「ローカルファイルを閲覧」を選びます。**冬のアップデート（ビルド27303976）以降**は、まず `game/citadel/gameinfo.gi` のバックアップをゲームフォルダーの外に保存してください。ファイルをテキストエディターで開き、`FileSystem` 内の `SearchPaths` では言語設定を残し、addons・citadel・core の部分を次のように設定してください。addons の1行だけを追加すると、起動時に user_keys_default を読み込めない場合があります。
 
    ```text
    Game    citadel/addons
+   Mod     citadel
+   Write   citadel
    Game    citadel
+   Mod     core
+   Write   core
+   Game    core
    ```
 
 3. 使用するVPKを `game/citadel/addons/` にコピーします。コレクション版は元のファイル名のまま使います。同じ番号のMODがすでにある場合は、先に別の場所にバックアップしてください。個別版では、各VPKに `pak60_dir.vpk` のような空き番号の名前を付けます。

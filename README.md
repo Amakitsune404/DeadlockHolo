@@ -1,6 +1,6 @@
 # DeadlockHolo
 
-English · [Русский](README.ru.md)
+English · [Русский](README.ru.md) · [日本語](README.ja.md)
 
 Deadlock character mods by Amakitsune. Take aim with Botan’s rifle, fire carrots from Pekora’s bazooka or grapple with Bijou’s crystal hook. The collection covers 11 heroes.
 
